@@ -1,484 +1,55 @@
-<div align="center">
-<div><a href="https://cloud.layer5.io/user/d1c3f83f-ea24-4b66-bf88-11ed0e64ceea?tab=badges&badge=first-design" alt="First Design" ><img width="175px" height="252px" src="https://badges.layer5.io/assets/badges/first-design/first-design.png" alt="First Design" /></a><br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<sup><a href="https://badges.layer5.io">Get your own badge</a></sup></div>
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0F0C29,35:302B63,70:6D28D9,100:8B5CF6&text=Muhammad%20Hamza&fontColor=FFFFFF&fontSize=54&fontAlignY=38&desc=Computer%20Science%20Student%20-%20Software%20Engineer%20-%20AI%20and%20Data%20Learner&descAlignY=58&animation=fadeIn" />
+# Muhammad Hamza
 
-<br/>
+I'm a third-semester Computer Science student at NUST SEECS in Islamabad, graduating in 2029. I build machine learning systems and measure how well they work.
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&duration=2800&pause=900&color=A78BFA&center=true&vCenter=true&width=980&lines=CS+Student+%40+NUST+SEECS%2C+Islamabad;Building+real+software+with+Java+%7C+SQLite+%7C+Python+%7C+C%2B%2B;JavaFX+apps+%7C+Relational+Databases+%7C+Pathfinding+Algorithms;Turning+coursework+into+production-grade+projects" alt="Typing SVG" />
+**I'm looking for a software engineering or machine learning internship, in Pakistan or remote.**
 
-<br/><br/>
+[Portfolio](https://muhammad-hamza-dev-1899.github.io/) · [LinkedIn](https://www.linkedin.com/in/muhammad-hamza-a1b65938b) · [Email](mailto:mhamza.bscs25seecs@seecs.edu.pk)
 
-<img src="https://img.shields.io/badge/BS%20Computer%20Science-NUST%20SEECS-4F46E5?style=for-the-badge&logo=academia&logoColor=white" />
-<img src="https://img.shields.io/badge/Expected%20Graduation-2029-7C3AED?style=for-the-badge&logo=google-scholar&logoColor=white" />
-<img src="https://img.shields.io/badge/Semester%203-BSCS--15B-8B5CF6?style=for-the-badge&logo=bookstack&logoColor=white" />
-<img src="https://img.shields.io/badge/Location-Islamabad%2C%20Pakistan-312E81?style=for-the-badge&logo=googlemaps&logoColor=white" />
+## Projects
 
-<br/><br/>
+### [Urdu Neural Compression](https://github.com/Muhammad-Hamza-dev-1899/urdu-neural-compression)
 
-<a href="https://muhammad-hamza-dev-1899.github.io/">
-  <img src="https://img.shields.io/badge/Portfolio-Visit%20Site-6D28D9?style=flat-square&logo=githubpages&logoColor=white" />
-</a>
-&nbsp;
-<a href="https://www.linkedin.com/in/muhammad-hamza-a1b65938b">
-  <img src="https://img.shields.io/badge/LinkedIn-Connect-4F46E5?style=flat-square&logo=linkedin&logoColor=white" />
-</a>
-&nbsp;
-<a href="mailto:mhamza.bscs25seecs@seecs.edu.pk">
-  <img src="https://img.shields.io/badge/Email-Contact-7C3AED?style=flat-square&logo=gmail&logoColor=white" />
-</a>
-&nbsp;
-<a href="https://github.com/Muhammad-Hamza-dev-1899">
-  <img src="https://img.shields.io/badge/GitHub-Profile-111827?style=flat-square&logo=github&logoColor=white" />
-</a>
+A lossless compressor for Urdu text. A 1.84M-parameter character Transformer, trained from scratch, drives a custom arithmetic coder.
 
-<br/><br/>
+- Files are 38% smaller than `xz -9e` on 4.5 MB of held-out text, not counting the size of the model
+- Every test file decompresses bit for bit, checked with SHA-256
+- Built with Python, PyTorch and NumPy
 
-<img src="https://komarev.com/ghpvc/?username=Muhammad-Hamza-dev-1899&label=Profile%20Views&color=7c3aed&style=flat-square" />
-&nbsp;
-<img src="https://img.shields.io/github/followers/Muhammad-Hamza-dev-1899?label=Followers&style=flat-square&color=4f46e5&logo=github" />
-&nbsp;
-<img src="https://img.shields.io/github/stars/Muhammad-Hamza-dev-1899?label=Stars&style=flat-square&color=8b5cf6&logo=github" />
+### [SwarmTrace](https://github.com/Muhammad-Hamza-dev-1899/swarmtrace)
 
-</div>
+Finds networks of coordinated bot accounts and explains why each one was flagged. [See the live report](https://muhammad-hamza-dev-1899.github.io/swarmtrace/).
 
----
+- Averages 0.975 F1 on five held-out synthetic datasets
+- Combines timing, near-duplicate text, shared links and profile patterns in one account graph
+- Built with Python, MinHash LSH, Louvain clustering, Streamlit and Docker
 
-## About
+### [Real-Time Video Analytics](https://github.com/Muhammad-Hamza-dev-1899/video-analytics-pipeline)
 
-I am a **BS Computer Science student at NUST SEECS**, Islamabad — one of Pakistan's top engineering institutions. My focus sits at the intersection of software engineering, applied databases, and practical AI, and I build things that go beyond academic requirements.
+Tracks people and vehicles, counts line crossings and raises zone alerts, using a pretrained YOLO11n detector and ByteTrack.
 
-In my first year I shipped a **Reddit-inspired desktop application** with a 15-table SQLite schema and a Java Swing UI, implemented **Dijkstra and A\* pathfinding** inside a JavaFX campus navigation tool, built a **combinational password-checker circuit** with 74LS85 comparators from schematic to breadboard, and designed a **C++ SFML graphing calculator** in my first semester. I track everything in Git, write structured lab reports, and treat each project like a production deliverable.
+- TensorRT FP16 ran at 324 FPS against 164 FPS for PyTorch, with 5.8% fewer detections
+- Built with Python, PyTorch, OpenCV, ONNX Runtime and TensorRT
 
-My goal is to grow into a strong software engineer and ML practitioner by continuing to build high-quality projects, deepening my fundamentals, and contributing to real-world products.
+### More projects
 
-<br/>
+| Project | What it is | Built with |
+|---|---|---|
+| [ImpactForge](https://github.com/Muhammad-Hamza-dev-1899/Hacktober_Fest_Project_ImpactForge) ([demo](https://impactforge-muhammad.vercel.app/)) | Hackathon prototype that turns a one-line idea into a charity campaign page. Payments are simulated. | TypeScript, Next.js, Claude API |
+| [Clixky](https://github.com/Muhammad-Hamza-dev-1899/clixky) | Reddit-style desktop app, built as a group project. I designed the 15-table schema and connected the database to the interface. | Java, Swing, SQLite |
+| NUST Navigator | Offline campus route finder using Dijkstra and A*. Solo project, code not yet public. | Java, JavaFX |
 
-<table>
-<tr>
-<td width="50%">
+## Skills
 
-### Current Focus
+- **Languages:** Python, Java, C++, SQL, TypeScript
+- **Machine learning:** PyTorch, NumPy, Pandas, OpenCV, ONNX Runtime, TensorRT
+- **Software:** SQLite, MySQL, Git, Docker, Linux, GitHub Actions, JavaFX, Next.js
 
-- Object-Oriented Design (Java · JavaFX · Design Patterns)
-- Relational Database Engineering (SQLite · Normalization · BCNF)
-- Algorithm Design (Pathfinding · Graph Traversal · Combinational Logic)
-- Machine Learning Fundamentals (Supervised Learning · scikit-learn)
-- Data Science Tooling (NumPy · Pandas · Matplotlib)
-- Mathematical Foundations (Multivariable Calculus · Linear Algebra)
-- Digital Logic and Hardware Simulation (Proteus · ModelSim)
+## Courses
 
-</td>
-<td width="50%">
-
-### Open To
-
-- Software Engineering Internships
-- AI and Machine Learning Internships
-- Backend and Full-Stack Projects
-- Java · Python · C++ Collaboration
-- Database Design Projects
-- Academic Research Partnerships
-- Open Source Contribution
-
-</td>
-</tr>
-</table>
-
----
-
-## Tech Stack
-
-<div align="center">
-
-### Languages
-
-<img src="https://skillicons.dev/icons?i=java,cpp,python,js,html,css&theme=dark" />
-
-<br/><br/>
-
-### Frontend and GUI
-
-<img src="https://skillicons.dev/icons?i=html,css,js&theme=dark" />
-
-<br/><br/>
-
-<img src="https://img.shields.io/badge/JavaFX-GUI%20Framework-4F46E5?style=for-the-badge&logo=openjdk&logoColor=white" />
-<img src="https://img.shields.io/badge/Java%20Swing-Desktop%20UI-6D28D9?style=for-the-badge&logo=openjdk&logoColor=white" />
-<img src="https://img.shields.io/badge/SFML-C%2B%2B%20Graphics-7C3AED?style=for-the-badge&logo=cplusplus&logoColor=white" />
-
-<br/><br/>
-
-### Backend and Databases
-
-<img src="https://skillicons.dev/icons?i=mysql,sqlite&theme=dark" />
-
-<br/><br/>
-
-<img src="https://img.shields.io/badge/JDBC-Java%20DB%20Connectivity-4F46E5?style=for-the-badge&logo=openjdk&logoColor=white" />
-<img src="https://img.shields.io/badge/SQLite%20Browser-DB%20Management-312E81?style=for-the-badge&logo=sqlite&logoColor=white" />
-<img src="https://img.shields.io/badge/Schema%20Design-3NF%20and%20BCNF-6D28D9?style=for-the-badge&logo=databricks&logoColor=white" />
-
-<br/><br/>
-
-### Cloud, DevOps and Tooling
-
-<img src="https://skillicons.dev/icons?i=git,github,vscode,idea,linux&theme=dark" />
-
-<br/><br/>
-
-<img src="https://img.shields.io/badge/Proteus-Circuit%20Simulation-4F46E5?style=for-the-badge&logo=electron&logoColor=white" />
-<img src="https://img.shields.io/badge/ModelSim-HDL%20Simulation-7C3AED?style=for-the-badge&logo=xilinx&logoColor=white" />
-<img src="https://img.shields.io/badge/GitHub%20Pages-Deployment-111827?style=for-the-badge&logo=github&logoColor=white" />
-<img src="https://img.shields.io/badge/Kaggle-ML%20Notebooks-4F46E5?style=for-the-badge&logo=kaggle&logoColor=white" />
-<img src="https://img.shields.io/badge/Ollama-Local%20AI%20Runtime-6D28D9?style=for-the-badge&logo=llvm&logoColor=white" />
-
-</div>
-
----
-
-## AI and ML Expertise
-
-| Domain | Proficiency | Details |
-|---|:---:|---|
-| Supervised Learning | Beginner | Classification, regression, model evaluation with scikit-learn |
-| Data Wrangling | Beginner to Intermediate | NumPy arrays, Pandas DataFrames, data cleaning pipelines |
-| Data Visualization | Beginner to Intermediate | Matplotlib plots, statistical charts, mathematical surface rendering |
-| ML Tooling | Beginner | Kaggle notebooks, IBM SkillsBuild AI labs, Jupyter workflows |
-| Local AI Deployment | Intermediate | Running Qwen 2.5 and other models locally via Ollama on Linux |
-| Mathematical Foundations | Intermediate | Multivariable calculus, linear algebra, gradient-based optimization concepts |
-| Algorithm Design | Intermediate | Graph search (Dijkstra, A*), combinational logic minimization (K-map, QMC) |
-
----
-
-## Featured Projects
-
-<details>
-<summary><b>NUST Navigator — Smart Campus Navigation and Shuttle Assistant</b></summary>
-
-<br/>
-
-An offline Java desktop application for navigating the NUST H-12 campus, built as a solo OOP semester project. Implements two independent pathfinding algorithms over a weighted campus graph, layered on top of a structured JavaFX interface with map-based visuals, shuttle schedules, and accessibility metadata.
-
-| Category | Details |
-|---|---|
-| Stack | Java 17, JavaFX, IntelliJ IDEA |
-| Algorithms | Dijkstra (shortest path), A* (heuristic-guided search) |
-| Architecture | 26-class OOP design — Nodes, Edges, Graph, PathFinder, MapRenderer, ShuttleService |
-| Performance | Sub-second route resolution across the full NUST campus graph |
-| Impact | Solo deliverable demonstrating production-level OOP, graph algorithms, and UI/UX thinking |
-| Status | Completed — awaiting GitHub upload |
-
-This project pushed me to design a full object-oriented system from scratch — class hierarchy, data modeling, algorithm integration, and UI state management — without any scaffolding or team support.
-
-</details>
-
-<br/>
-
-<details>
-<summary><b>Clixky — Reddit-Inspired Relational Desktop Platform</b></summary>
-
-<br/>
-
-A Reddit-style desktop application backed by a fully normalized SQLite database, built as a group Database Systems project. The schema covers users, posts, communities, comments, votes, messages, reports, and moderation workflows — 15 tables in BCNF with enforced referential integrity.
-
-| Category | Details |
-|---|---|
-| Stack | Java, Java Swing, SQLite, JDBC, IntelliJ IDEA |
-| Schema | 15-table normalized relational schema (BCNF) |
-| Features | Communities, posts, threaded comments, upvote system, DMs, saved posts, reporting |
-| My Scope | Schema architecture, JDBC integration layer, UI improvements, technology decisions |
-| Repository | [DB_Semester_2_Project](https://github.com/Muhammad-Hamza-dev-1899/DB_Semester_2_Project) |
-
-Designing the schema for a social platform from scratch — thinking through many-to-many relationships, vote integrity, and cascade rules — was the most valuable database engineering experience I have had so far.
-
-</details>
-
-<br/>
-
-<details>
-<summary><b>4-Digit Password Checker Circuit — Hardware and Simulation</b></summary>
-
-<br/>
-
-A combinational digital logic circuit implementing a 4-digit BCD password comparison system using 74LS85 magnitude comparators. Designed in Proteus, validated in ModelSim, and physically assembled on breadboard hardware.
-
-| Category | Details |
-|---|---|
-| Stack | Proteus 8, ModelSim, 74LS85 ICs, Breadboard, 7-segment displays |
-| Design | Purely combinational — no FSM, no clock dependency |
-| Logic | Cascaded 74LS85 comparators for 4-digit parallel BCD match detection |
-| Validation | Full timing diagram analysis in ModelSim, hardware match confirmed on breadboard |
-| Status | Presented — full PPTX documentation delivered |
-
-This project bridged theory and hardware in a way that no amount of lecture slides could — debugging physical wiring failures taught me more about signal propagation and IC tolerances than any simulation.
-
-</details>
-
-<br/>
-
-<details>
-<summary><b>Graphing Calculator — SFML C++ GUI Application</b></summary>
-
-<br/>
-
-A C++ desktop graphing calculator with a real-time rendering window built using SFML, developed during my first semester after studying calculus function behavior. My first software project with a visual user interface.
-
-| Category | Details |
-|---|---|
-| Stack | C++, SFML, Microsoft Visual Studio |
-| Features | Real-time mathematical function plotting, coordinate grid, zoom and pan |
-| Impact | First complete GUI deliverable — broke out of console-only programming |
-| Status | Complete — not yet uploaded publicly |
-
-Moving from terminal output to a rendered canvas in C++ was a step-change in how I think about software. This project made abstraction feel tangible.
-
-</details>
-
-<br/>
-
-<details>
-<summary><b>Personal Portfolio Website</b></summary>
-
-<br/>
-
-A responsive personal portfolio site built from scratch in HTML, CSS, and JavaScript, deployed via GitHub Pages. Used to present academic background, project portfolio, and contact information in a recruiter-accessible format.
-
-| Category | Details |
-|---|---|
-| Stack | HTML, CSS, JavaScript |
-| Deployment | GitHub Pages |
-| Focus | Semantic structure, responsive layout, professional content presentation |
-| Live Site | [muhammad-hamza-dev-1899.github.io](https://muhammad-hamza-dev-1899.github.io/) |
-| Repository | [Muhammad-Hamza-dev-1899.github.io](https://github.com/Muhammad-Hamza-dev-1899/Muhammad-Hamza-dev-1899.github.io) |
-
-Building and maintaining a public portfolio site early in my studies was a deliberate choice — it forces clarity on how I present my work and ensures I have a permanent, evolving record of what I have shipped.
-
-</details>
-
----
-
-## Academic Experience
-
-**BS Computer Science Student — National University of Sciences and Technology (NUST SEECS)**
-`Spring 2025 — Spring 2029 (Expected)`
-
-Enrolled in the BSCS program at SEECS, one of Pakistan's premier engineering faculties. Carrying a full course load while shipping production-quality academic projects each semester.
-
-- Designed and implemented a full relational schema (15 tables, BCNF) for a social platform in Database Systems
-- Built a graph-algorithm-driven campus navigation tool as a solo OOP project (Dijkstra and A*)
-- Implemented combinational logic circuits from schematic to physical breadboard in Digital Logic Design
-- Completed derivations and computational assignments in Multivariable Calculus and Linear Algebra
-- Maintained active use of Git for all project deliverables from semester one
-
-<br/>
-
-<img src="https://img.shields.io/badge/CS--212-OOP%20with%20Java-4F46E5?style=flat-square&logo=openjdk&logoColor=white" />
-<img src="https://img.shields.io/badge/CS--220-Database%20Systems-6D28D9?style=flat-square&logo=sqlite&logoColor=white" />
-<img src="https://img.shields.io/badge/EE--223-Digital%20Logic%20Design-7C3AED?style=flat-square&logo=electron&logoColor=white" />
-<img src="https://img.shields.io/badge/MATH--234-Multivariable%20Calculus-312E81?style=flat-square&logo=wolfram&logoColor=white" />
-<img src="https://img.shields.io/badge/MATH-Linear%20Algebra-4F46E5?style=flat-square&logo=matrix&logoColor=white" />
-
----
-
-## Achievements
-
-<div align="center">
-
-| Recognition | Details |
-|---|---|
-| NUST SEECS Admission | Secured admission to one of Pakistan's top CS programs in 2025 |
-| Solo OOP Project Delivery | Designed and shipped a 26-class JavaFX pathfinding app independently |
-| Database System Design | Architected a 15-table BCNF-normalized schema for a social platform |
-| Hardware Implementation | Implemented a 4-digit password checker on breadboard using 74LS85 ICs |
-| Portfolio Website Live | Built and deployed personal portfolio on GitHub Pages in semester 1 |
-| Local AI Setup | Running Ollama and Qwen 2.5 locally on Linux — RTX 4050 accelerated |
-| AI Builders Challenge | Enrolled in IBM SkillsBuild AI Builders Challenge with hands-on labs |
-| Supervised ML Training | Active learner in DeepLearning.AI Supervised Machine Learning course |
-
-</div>
-
----
-
-## Certifications
-
-<div align="center">
-
-### Coursera and DeepLearning.AI
-
-<img src="https://img.shields.io/badge/Coursera-Supervised%20Machine%20Learning%20Ongoing-4F46E5?style=for-the-badge&logo=coursera&logoColor=white" />
-<img src="https://img.shields.io/badge/Coursera-Stanford%20Statistics%20and%20Math-6D28D9?style=for-the-badge&logo=coursera&logoColor=white" />
-
-<br/><br/>
-
-### IBM and freeCodeCamp
-
-<img src="https://img.shields.io/badge/IBM%20SkillsBuild-AI%20Builders%20Challenge-7C3AED?style=for-the-badge&logo=ibm&logoColor=white" />
-<img src="https://img.shields.io/badge/freeCodeCamp-Python%20for%20Data%20Science-312E81?style=for-the-badge&logo=freecodecamp&logoColor=white" />
-
-<br/><br/>
-
-### Harvard
-
-<img src="https://img.shields.io/badge/CS50-Introduction%20to%20Computer%20Science-4F46E5?style=for-the-badge&logo=harvard&logoColor=white" />
-
-<br/><br/>
-
-### Kaggle
-
-<img src="https://img.shields.io/badge/Kaggle-Machine%20Learning%20Mini--Course-6D28D9?style=for-the-badge&logo=kaggle&logoColor=white" />
-
-</div>
-
----
-
-## Public GitHub Repositories
-
-| Repository | Type | Stack | Notes |
-|---|---|---|---|
-| [DB_Semester_2_Project](https://github.com/Muhammad-Hamza-dev-1899/DB_Semester_2_Project) | Academic Project | Java · SQLite · Swing | Clixky — Reddit-inspired DB systems project |
-| [Muhammad-Hamza-dev-1899.github.io](https://github.com/Muhammad-Hamza-dev-1899/Muhammad-Hamza-dev-1899.github.io) | Portfolio Site | HTML · CSS · JS | Personal portfolio deployed via GitHub Pages |
-| [my-portfolio](https://github.com/Muhammad-Hamza-dev-1899/my-portfolio) | Domain Setup | JavaScript | .is-a.dev subdomain configuration |
-| [hands-on-labs](https://github.com/Muhammad-Hamza-dev-1899/hands-on-labs) | Learning Labs | Jupyter Notebook | IBM SkillsBuild AI Builders Challenge labs |
-
----
-
-## GitHub Analytics
-
-<div align="center">
-
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=Muhammad-Hamza-dev-1899&show_icons=true&theme=midnight-purple&hide_border=true&bg_color=0D1117&title_color=A78BFA&icon_color=8B5CF6&text_color=E5E7EB&count_private=true" />
-
-<br/><br/>
-
-<img height="180em" src="https://streak-stats.demolab.com?user=Muhammad-Hamza-dev-1899&theme=midnight-purple&hide_border=true&background=0D1117&ring=8B5CF6&fire=A78BFA&currStreakLabel=C4B5FD" />
-
-<br/><br/>
-
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Muhammad-Hamza-dev-1899&layout=compact&theme=midnight-purple&hide_border=true&bg_color=0D1117&title_color=A78BFA&text_color=E5E7EB&langs_count=8" />
-
-</div>
-
----
-
-## GitHub Trophies
-
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=Muhammad-Hamza-dev-1899&theme=discord&no-frame=true&no-bg=true&margin-w=10&margin-h=10&column=4" />
-
-</div>
-
----
-
-## Contribution Activity
-
-<div align="center">
-
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Muhammad-Hamza-dev-1899&bg_color=0D1117&color=C4B5FD&line=8B5CF6&point=A78BFA&area=true&hide_border=true" />
-
-</div>
-
----
-
-## Contribution Snake
-
-<div align="center">
+CS50 (Harvard), Python for Data Science (freeCodeCamp), Machine Learning (Kaggle), and Supervised Machine Learning (DeepLearning.AI, in progress)
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Muhammad-Hamza-dev-1899/Muhammad-Hamza-dev-1899/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Muhammad-Hamza-dev-1899/Muhammad-Hamza-dev-1899/output/github-snake.svg" />
-  <img alt="GitHub contribution snake animation" src="https://raw.githubusercontent.com/Muhammad-Hamza-dev-1899/Muhammad-Hamza-dev-1899/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Muhammad-Hamza-dev-1899/Muhammad-Hamza-dev-1899/output/github-snake-dark.svg">
+  <img alt="Animation of a snake moving across my GitHub contribution graph" src="https://raw.githubusercontent.com/Muhammad-Hamza-dev-1899/Muhammad-Hamza-dev-1899/output/github-snake.svg">
 </picture>
-
-</div>
-
----
-
-## Current Focus
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-**📚 Learning**
-- Data Structures and Algorithms (graphs, trees, dynamic programming)
-- Object-Oriented Design Patterns
-- Relational Database Internals
-- Supervised Machine Learning (regression, classification, evaluation)
-- Python for Data Science (NumPy, Pandas, Matplotlib, scikit-learn)
-
-</td>
-<td width="50%" valign="top">
-
-**🔨 Building**
-- Java desktop applications (JavaFX, Swing)
-- SQLite-backed relational systems
-- GUI-driven academic tools
-- Personal portfolio projects
-- AI and data science practice notebooks
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-**🔭 Exploring**
-- Software Engineering principles and architecture
-- Applied ML and model deployment
-- Local AI inference (Ollama, quantized models)
-- Full-stack application development
-- Clean user-focused interface design
-
-</td>
-<td width="50%" valign="top">
-
-**🤝 Open To**
-- Software Engineering Internships (Pakistan or remote)
-- AI and Machine Learning Internships
-- Backend and Database Projects
-- Java, Python, and C++ Collaboration
-- Academic Research and Open Source Learning
-
-</td>
-</tr>
-</table>
-
----
-
-## Connect
-
-<div align="center">
-
-<a href="mailto:mhamza.bscs25seecs@seecs.edu.pk">
-  <img src="https://img.shields.io/badge/Gmail-mhamza.bscs25seecs%40seecs.edu.pk-7C3AED?style=for-the-badge&logo=gmail&logoColor=white" />
-</a>
-
-<br/><br/>
-
-<a href="https://www.linkedin.com/in/muhammad-hamza-a1b65938b">
-  <img src="https://img.shields.io/badge/LinkedIn-Muhammad%20Hamza-4F46E5?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
-
-<br/><br/>
-
-<a href="https://github.com/Muhammad-Hamza-dev-1899">
-  <img src="https://img.shields.io/badge/GitHub-Muhammad--Hamza--dev--1899-111827?style=for-the-badge&logo=github&logoColor=white" />
-</a>
-
-<br/><br/>
-
-<a href="https://muhammad-hamza-dev-1899.github.io/">
-  <img src="https://img.shields.io/badge/Portfolio-Visit%20Portfolio-6D28D9?style=for-the-badge&logo=githubpages&logoColor=white" />
-</a>
-
-</div>
-
----
-
-<div align="center">
-
-### Shipping production-quality software from semester one — one project at a time.
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=140&section=footer&color=0:8B5CF6,40:6D28D9,75:302B63,100:0F0C29" />
-
-</div>
