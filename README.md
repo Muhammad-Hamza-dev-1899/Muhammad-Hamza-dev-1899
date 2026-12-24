@@ -37,6 +37,9 @@ Tracks people and vehicles, counts line crossings and raises zone alerts, using 
 |---|---|---|
 | [ImpactForge](https://github.com/Muhammad-Hamza-dev-1899/Hacktober_Fest_Project_ImpactForge) ([demo](https://impactforge-muhammad.vercel.app/)) | Hackathon prototype that turns a one-line idea into a charity campaign page. Payments are simulated. | TypeScript, Next.js, Claude API |
 | [Clixky](https://github.com/Muhammad-Hamza-dev-1899/clixky) | Reddit-style desktop app, built as a group project. I designed the 15-table schema and connected the database to the interface. | Java, Swing, SQLite |
+| [TCP Load Balancer](https://github.com/Muhammad-Hamza-dev-1899/tcp-load-balancer-go) | Layer 4 load balancer with health checks and failover, built in a team of two. I wrote the TCP relay engine and the config loader. | Go, Docker |
+| [Huffman File Compressor](https://github.com/Muhammad-Hamza-dev-1899/huffman-file-compression) | Command-line file compressor built on hand-written data structures, as a group project. | C++17, CMake |
+| [Ubuntu Wi-Fi Hotspot](https://github.com/Muhammad-Hamza-dev-1899/ubuntu-wifi-hotspot) | Shares a laptop's Wi-Fi without dropping its own connection, with an on/off switch in the GNOME panel. | Bash, GNOME Shell |
 | NUST Navigator | Offline campus route finder using Dijkstra and A*. Solo project, code not yet public. | Java, JavaFX |
 
 ## Skills
